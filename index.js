@@ -36,7 +36,7 @@ async function checkVoteParty() {
       alerted = true;
       const channel = await client.channels.fetch(CHANNEL_ID);
       await channel.send(
-        `🎉 ${ts()} Vote party incoming! Only **${remaining}** votes remaining!`,
+        `🎉 ${ts()} Vote party incoming! Only **${remaining}** votes remaining!\n <@&1512760259859583036>`,
       );
       console.log("Alert sent! Waiting for vote party to reset...");
     }
